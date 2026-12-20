@@ -1,0 +1,5 @@
+namespace core;
+
+import std;
+
+fn wavefronts(wg_size: i64) -> i64 { return wg_size / 64; }

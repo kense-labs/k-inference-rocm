@@ -1,0 +1,8 @@
+{
+  "scope": "ROCm 64 线程波前（Wavefront）计算核提交校验器与纯 K 向量缩放内核，计算波前数与 LDS 占用。",
+  "domain": "工作组大小（64 对齐）、波前数与 LDS 字节上限共 24 组状态。",
+  "mutant": [
+    "    if wg_size < 64 || wg_size > 1024 || (wg_size % 64) != 0 {",
+    "    if wg_size < 64 || wg_size >= 1024 || (wg_size % 64) != 0 {"
+  ]
+}
