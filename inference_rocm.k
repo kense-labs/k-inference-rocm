@@ -1,7 +1,7 @@
 namespace inference_rocm;
 
 import std;
-import .internal.core;
+import .internal.inference_rocm_core;
 
 struct RocmReceipt {
     ok:         bool = false,
@@ -29,5 +29,5 @@ fn submit_kernel(x: const f64[:], gain: f64, wg_size: i64, lds_bytes: i64) -> Ro
     }
     var s = 0.0;
     for i in 0..x.len { s += x[i] * gain; }
-    return RocmReceipt { ok: true, rc: 0, wavefronts: core::wavefronts(wg_size), sum_out: s };
+    return RocmReceipt { ok: true, rc: 0, wavefronts: inference_rocm_core::wavefronts(wg_size), sum_out: s };
 }

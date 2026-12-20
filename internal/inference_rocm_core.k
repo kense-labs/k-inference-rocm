@@ -1,4 +1,4 @@
-namespace core;
+namespace inference_rocm_core;
 
 import std;
 
