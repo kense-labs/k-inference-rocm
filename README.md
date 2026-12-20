@@ -1,6 +1,6 @@
 # k-inference-rocm
 
-K1728 · 异构计算绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1728 · 异构计算绑定 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 ROCm 64 线程波前（Wavefront）计算核提交校验器与纯 K 向量缩放内核，计算波前数与 LDS 占用。
 
@@ -11,7 +11,7 @@ ROCm 64 线程波前（Wavefront）计算核提交校验器与纯 K 向量缩放
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import inference_rocm;`：
 
 ```sh
-k add kense-labs/k-inference-rocm --version "^0.1.0"
+k add kense-labs/k-inference-rocm --version "^0.1.1"
 k lock
 k audit
 ```
