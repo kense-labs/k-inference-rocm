@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `9e8cdfe8e27b41267441e91da3ba2fd7ca5edb52`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `666420b9c7d9f8c5ee4d37fdc067bbdbe4ba3d73`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为ROCm 64 线程波前（Wavefront）计算核提交校验器与纯 K 向量缩放内核，计算波前数与 LDS 占用。
 - [独立判据及枚举](model.k) 生成 10 个观察值，期望为真的有 2 个，为假的有 8 个。
 - 输入边界为工作组大小（64 对齐）、波前数与 LDS 字节上限共 24 组状态。
