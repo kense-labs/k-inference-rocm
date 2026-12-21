@@ -10,14 +10,14 @@ struct RocmReceipt {
     sum_out:    f64  = 0.0,
 }
 
-fn rocm_diagnostic(rc: i64) -> const u8[:] {
+inline fn rocm_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "workgroup size must be multiple of 64 in 64..1024"; }
     if rc == 2 { return "LDS size exceeds 65536 bytes"; }
     return "empty input tensor";
 }
 
-fn submit_kernel(x: const f64[:], gain: f64, wg_size: i64, lds_bytes: i64) -> RocmReceipt {
+inline fn submit_kernel(x: const f64[:], gain: f64, wg_size: i64, lds_bytes: i64) -> RocmReceipt {
     if wg_size < 64 || wg_size > 1024 || (wg_size % 64) != 0 {
         return RocmReceipt { ok: false, rc: 1, .. };
     }

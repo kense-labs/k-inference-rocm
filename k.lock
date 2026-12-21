@@ -1,3 +1,3 @@
 KLOCK	1
-project	inference_rocm	.	0.1.2	8c79ee9369e4a4b68d876528f65139a0f450423370de7ad9a3f7c9c3a2b44b2b
-checksum	84052f5d4ce429da3a1fde706e0e8336adfbc8eef2b165d1342eeac5d77260ac
+project	inference_rocm	.	0.1.3	8a42330ce6df7dd52c5dc371eb32aaff05f62c352eba70d959127b095e93204e
+checksum	1a07f8de2d5c616bbdfa11d1ce2866758db0eb58c5957dbcd3715aaa4214e4ac
